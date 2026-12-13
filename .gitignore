@@ -6,3 +6,5 @@ bundle.tar.gz
 SUBMIT.md
 __pycache__/
 *.pyc
+usage.jsonl
+prompt.txt
